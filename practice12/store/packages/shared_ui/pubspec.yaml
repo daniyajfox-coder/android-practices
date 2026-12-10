@@ -1,0 +1,16 @@
+name: shared_ui
+description: Локальный UI-kit с брендовыми ресурсами.
+version: 1.0.0
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.5.1
+flutter:
+  assets:
+    - assets/brand_logo.svg
+  fonts:
+    - family: SharedBrand
+      fonts:
+        - asset: assets/SharedBrand-Regular.ttf

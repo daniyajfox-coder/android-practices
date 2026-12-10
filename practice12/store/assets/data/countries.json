@@ -1,0 +1,1142 @@
+[
+  {
+    "name": "Andorra",
+    "code": "AD",
+    "flag": "🇦🇩",
+    "dialCode": ""
+  },
+  {
+    "name": "United Arab Emirates",
+    "code": "AE",
+    "flag": "🇦🇪",
+    "dialCode": "+971"
+  },
+  {
+    "name": "Afghanistan",
+    "code": "AF",
+    "flag": "🇦🇫",
+    "dialCode": "+93"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "code": "AG",
+    "flag": "🇦🇬",
+    "dialCode": "+1268"
+  },
+  {
+    "name": "Anguilla",
+    "code": "AI",
+    "flag": "🇦🇮",
+    "dialCode": "+1264"
+  },
+  {
+    "name": "Albania",
+    "code": "AL",
+    "flag": "🇦🇱",
+    "dialCode": "+355"
+  },
+  {
+    "name": "Armenia",
+    "code": "AM",
+    "flag": "🇦🇲",
+    "dialCode": "+374"
+  },
+  {
+    "name": "Angola",
+    "code": "AO",
+    "flag": "🇦🇴",
+    "dialCode": "+244"
+  },
+  {
+    "name": "Antarctica",
+    "code": "AQ",
+    "flag": "🇦🇶",
+    "dialCode": ""
+  },
+  {
+    "name": "Argentina",
+    "code": "AR",
+    "flag": "🇦🇷",
+    "dialCode": "+54"
+  },
+  {
+    "name": "American Samoa",
+    "code": "AS",
+    "flag": "🇦🇸",
+    "dialCode": "+1684"
+  },
+  {
+    "name": "Austria",
+    "code": "AT",
+    "flag": "🇦🇹",
+    "dialCode": "+43"
+  },
+  {
+    "name": "Australia",
+    "code": "AU",
+    "flag": "🇦🇺",
+    "dialCode": "+61"
+  },
+  {
+    "name": "Aruba",
+    "code": "AW",
+    "flag": "🇦🇼",
+    "dialCode": "+297"
+  },
+  {
+    "name": "Åland Islands",
+    "code": "AX",
+    "flag": "🇦🇽",
+    "dialCode": ""
+  },
+  {
+    "name": "Azerbaijan",
+    "code": "AZ",
+    "flag": "🇦🇿",
+    "dialCode": "+994"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "code": "BA",
+    "flag": "🇧🇦",
+    "dialCode": "+387"
+  },
+  {
+    "name": "Barbados",
+    "code": "BB",
+    "flag": "🇧🇧",
+    "dialCode": "+1246"
+  },
+  {
+    "name": "Bangladesh",
+    "code": "BD",
+    "flag": "🇧🇩",
+    "dialCode": "+880"
+  },
+  {
+    "name": "Belgium",
+    "code": "BE",
+    "flag": "🇧🇪",
+    "dialCode": "+32"
+  },
+  {
+    "name": "Burkina Faso",
+    "code": "BF",
+    "flag": "🇧🇫",
+    "dialCode": "+226"
+  },
+  {
+    "name": "Bulgaria",
+    "code": "BG",
+    "flag": "🇧🇬",
+    "dialCode": "+359"
+  },
+  {
+    "name": "Bahrain",
+    "code": "BH",
+    "flag": "🇧🇭",
+    "dialCode": "+973"
+  },
+  {
+    "name": "Burundi",
+    "code": "BI",
+    "flag": "🇧🇮",
+    "dialCode": "+257"
+  },
+  {
+    "name": "Benin",
+    "code": "BJ",
+    "flag": "🇧🇯",
+    "dialCode": "+229"
+  },
+  {
+    "name": "Saint Barthélemy",
+    "code": "BL",
+    "flag": "🇧🇱",
+    "dialCode": ""
+  },
+  {
+    "name": "Bermuda",
+    "code": "BM",
+    "flag": "🇧🇲",
+    "dialCode": "+1441"
+  },
+  {
+    "name": "Brunei Darussalam",
+    "code": "BN",
+    "flag": "🇧🇳",
+    "dialCode": ""
+  },
+  {
+    "name": "Bolivia, Plurinational State of",
+    "code": "BO",
+    "flag": "🇧🇴",
+    "dialCode": ""
+  },
+  {
+    "name": "Bonaire, Sint Eustatius and Saba",
+    "code": "BQ",
+    "flag": "🇧🇶",
+    "dialCode": ""
+  },
+  {
+    "name": "Brazil",
+    "code": "BR",
+    "flag": "🇧🇷",
+    "dialCode": "+55"
+  },
+  {
+    "name": "Bahamas",
+    "code": "BS",
+    "flag": "🇧🇸",
+    "dialCode": ""
+  },
+  {
+    "name": "Bhutan",
+    "code": "BT",
+    "flag": "🇧🇹",
+    "dialCode": "+975"
+  },
+  {
+    "name": "Bouvet Island",
+    "code": "BV",
+    "flag": "🇧🇻",
+    "dialCode": ""
+  },
+  {
+    "name": "Botswana",
+    "code": "BW",
+    "flag": "🇧🇼",
+    "dialCode": "+267"
+  },
+  {
+    "name": "Belarus",
+    "code": "BY",
+    "flag": "🇧🇾",
+    "dialCode": "+375"
+  },
+  {
+    "name": "Belize",
+    "code": "BZ",
+    "flag": "🇧🇿",
+    "dialCode": "+501"
+  },
+  {
+    "name": "Canada",
+    "code": "CA",
+    "flag": "🇨🇦",
+    "dialCode": "+1"
+  },
+  {
+    "name": "Cocos (Keeling) Islands",
+    "code": "CC",
+    "flag": "🇨🇨",
+    "dialCode": "+61"
+  },
+  {
+    "name": "Congo, The Democratic Republic of the",
+    "code": "CD",
+    "flag": "🇨🇩",
+    "dialCode": ""
+  },
+  {
+    "name": "Central African Republic",
+    "code": "CF",
+    "flag": "🇨🇫",
+    "dialCode": "+236"
+  },
+  {
+    "name": "Congo",
+    "code": "CG",
+    "flag": "🇨🇬",
+    "dialCode": ""
+  },
+  {
+    "name": "Switzerland",
+    "code": "CH",
+    "flag": "🇨🇭",
+    "dialCode": "+41"
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "code": "CI",
+    "flag": "🇨🇮",
+    "dialCode": ""
+  },
+  {
+    "name": "Cook Islands",
+    "code": "CK",
+    "flag": "🇨🇰",
+    "dialCode": "+682"
+  },
+  {
+    "name": "Chile",
+    "code": "CL",
+    "flag": "🇨🇱",
+    "dialCode": "+56"
+  },
+  {
+    "name": "Cameroon",
+    "code": "CM",
+    "flag": "🇨🇲",
+    "dialCode": "+237"
+  },
+  {
+    "name": "China",
+    "code": "CN",
+    "flag": "🇨🇳",
+    "dialCode": "+86"
+  },
+  {
+    "name": "Colombia",
+    "code": "CO",
+    "flag": "🇨🇴",
+    "dialCode": "+57"
+  },
+  {
+    "name": "Costa Rica",
+    "code": "CR",
+    "flag": "🇨🇷",
+    "dialCode": "+506"
+  },
+  {
+    "name": "Cuba",
+    "code": "CU",
+    "flag": "🇨🇺",
+    "dialCode": "+53"
+  },
+  {
+    "name": "Cabo Verde",
+    "code": "CV",
+    "flag": "🇨🇻",
+    "dialCode": ""
+  },
+  {
+    "name": "Curaçao",
+    "code": "CW",
+    "flag": "🇨🇼",
+    "dialCode": ""
+  },
+  {
+    "name": "Christmas Island",
+    "code": "CX",
+    "flag": "🇨🇽",
+    "dialCode": "+61"
+  },
+  {
+    "name": "Cyprus",
+    "code": "CY",
+    "flag": "🇨🇾",
+    "dialCode": "+357"
+  },
+  {
+    "name": "Czechia",
+    "code": "CZ",
+    "flag": "🇨🇿",
+    "dialCode": ""
+  },
+  {
+    "name": "Germany",
+    "code": "DE",
+    "flag": "🇩🇪",
+    "dialCode": "+49"
+  },
+  {
+    "name": "Djibouti",
+    "code": "DJ",
+    "flag": "🇩🇯",
+    "dialCode": "+253"
+  },
+  {
+    "name": "Denmark",
+    "code": "DK",
+    "flag": "🇩🇰",
+    "dialCode": "+45"
+  },
+  {
+    "name": "Dominica",
+    "code": "DM",
+    "flag": "🇩🇲",
+    "dialCode": "+1767"
+  },
+  {
+    "name": "Dominican Republic",
+    "code": "DO",
+    "flag": "🇩🇴",
+    "dialCode": "+1809"
+  },
+  {
+    "name": "Algeria",
+    "code": "DZ",
+    "flag": "🇩🇿",
+    "dialCode": "+213"
+  },
+  {
+    "name": "Ecuador",
+    "code": "EC",
+    "flag": "🇪🇨",
+    "dialCode": "+593"
+  },
+  {
+    "name": "Estonia",
+    "code": "EE",
+    "flag": "🇪🇪",
+    "dialCode": "+372"
+  },
+  {
+    "name": "Egypt",
+    "code": "EG",
+    "flag": "🇪🇬",
+    "dialCode": "+20"
+  },
+  {
+    "name": "Western Sahara",
+    "code": "EH",
+    "flag": "🇪🇭",
+    "dialCode": "+212"
+  },
+  {
+    "name": "Eritrea",
+    "code": "ER",
+    "flag": "🇪🇷",
+    "dialCode": "+291"
+  },
+  {
+    "name": "Spain",
+    "code": "ES",
+    "flag": "🇪🇸",
+    "dialCode": "+34"
+  },
+  {
+    "name": "Ethiopia",
+    "code": "ET",
+    "flag": "🇪🇹",
+    "dialCode": "+251"
+  },
+  {
+    "name": "Finland",
+    "code": "FI",
+    "flag": "🇫🇮",
+    "dialCode": "+358"
+  },
+  {
+    "name": "Fiji",
+    "code": "FJ",
+    "flag": "🇫🇯",
+    "dialCode": "+679"
+  },
+  {
+    "name": "Falkland Islands (Malvinas)",
+    "code": "FK",
+    "flag": "🇫🇰",
+    "dialCode": ""
+  },
+  {
+    "name": "Micronesia, Federated States of",
+    "code": "FM",
+    "flag": "🇫🇲",
+    "dialCode": ""
+  },
+  {
+    "name": "Faroe Islands",
+    "code": "FO",
+    "flag": "🇫🇴",
+    "dialCode": "+298"
+  },
+  {
+    "name": "France",
+    "code": "FR",
+    "flag": "🇫🇷",
+    "dialCode": "+33"
+  },
+  {
+    "name": "Gabon",
+    "code": "GA",
+    "flag": "🇬🇦",
+    "dialCode": "+241"
+  },
+  {
+    "name": "United Kingdom",
+    "code": "GB",
+    "flag": "🇬🇧",
+    "dialCode": "+44"
+  },
+  {
+    "name": "Grenada",
+    "code": "GD",
+    "flag": "🇬🇩",
+    "dialCode": "+1473"
+  },
+  {
+    "name": "Georgia",
+    "code": "GE",
+    "flag": "🇬🇪",
+    "dialCode": "+995"
+  },
+  {
+    "name": "French Guiana",
+    "code": "GF",
+    "flag": "🇬🇫",
+    "dialCode": "+594"
+  },
+  {
+    "name": "Guernsey",
+    "code": "GG",
+    "flag": "🇬🇬",
+    "dialCode": "+44"
+  },
+  {
+    "name": "Ghana",
+    "code": "GH",
+    "flag": "🇬🇭",
+    "dialCode": "+233"
+  },
+  {
+    "name": "Gibraltar",
+    "code": "GI",
+    "flag": "🇬🇮",
+    "dialCode": "+350"
+  },
+  {
+    "name": "Greenland",
+    "code": "GL",
+    "flag": "🇬🇱",
+    "dialCode": "+299"
+  },
+  {
+    "name": "Gambia",
+    "code": "GM",
+    "flag": "🇬🇲",
+    "dialCode": ""
+  },
+  {
+    "name": "Guinea",
+    "code": "GN",
+    "flag": "🇬🇳",
+    "dialCode": "+224"
+  },
+  {
+    "name": "Guadeloupe",
+    "code": "GP",
+    "flag": "🇬🇵",
+    "dialCode": "+590"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "code": "GQ",
+    "flag": "🇬🇶",
+    "dialCode": "+240"
+  },
+  {
+    "name": "Greece",
+    "code": "GR",
+    "flag": "🇬🇷",
+    "dialCode": "+30"
+  },
+  {
+    "name": "South Georgia and the South Sandwich Islands",
+    "code": "GS",
+    "flag": "🇬🇸",
+    "dialCode": "+500"
+  },
+  {
+    "name": "Guatemala",
+    "code": "GT",
+    "flag": "🇬🇹",
+    "dialCode": "+502"
+  },
+  {
+    "name": "Guam",
+    "code": "GU",
+    "flag": "🇬🇺",
+    "dialCode": "+1671"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "code": "GW",
+    "flag": "🇬🇼",
+    "dialCode": "+245"
+  },
+  {
+    "name": "Guyana",
+    "code": "GY",
+    "flag": "🇬🇾",
+    "dialCode": "+592"
+  },
+  {
+    "name": "Hong Kong",
+    "code": "HK",
+    "flag": "🇭🇰",
+    "dialCode": "+852"
+  },
+  {
+    "name": "Heard Island and McDonald Islands",
+    "code": "HM",
+    "flag": "🇭🇲",
+    "dialCode": ""
+  },
+  {
+    "name": "Honduras",
+    "code": "HN",
+    "flag": "🇭🇳",
+    "dialCode": "+504"
+  },
+  {
+    "name": "Croatia",
+    "code": "HR",
+    "flag": "🇭🇷",
+    "dialCode": "+385"
+  },
+  {
+    "name": "Haiti",
+    "code": "HT",
+    "flag": "🇭🇹",
+    "dialCode": "+509"
+  },
+  {
+    "name": "Hungary",
+    "code": "HU",
+    "flag": "🇭🇺",
+    "dialCode": "+36"
+  },
+  {
+    "name": "Indonesia",
+    "code": "ID",
+    "flag": "🇮🇩",
+    "dialCode": "+62"
+  },
+  {
+    "name": "Ireland",
+    "code": "IE",
+    "flag": "🇮🇪",
+    "dialCode": "+353"
+  },
+  {
+    "name": "Israel",
+    "code": "IL",
+    "flag": "🇮🇱",
+    "dialCode": "+972"
+  },
+  {
+    "name": "Isle of Man",
+    "code": "IM",
+    "flag": "🇮🇲",
+    "dialCode": "+44"
+  },
+  {
+    "name": "India",
+    "code": "IN",
+    "flag": "🇮🇳",
+    "dialCode": "+91"
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "code": "IO",
+    "flag": "🇮🇴",
+    "dialCode": "+246"
+  },
+  {
+    "name": "Iraq",
+    "code": "IQ",
+    "flag": "🇮🇶",
+    "dialCode": "+964"
+  },
+  {
+    "name": "Iran, Islamic Republic of",
+    "code": "IR",
+    "flag": "🇮🇷",
+    "dialCode": ""
+  },
+  {
+    "name": "Iceland",
+    "code": "IS",
+    "flag": "🇮🇸",
+    "dialCode": "+354"
+  },
+  {
+    "name": "Italy",
+    "code": "IT",
+    "flag": "🇮🇹",
+    "dialCode": "+39"
+  },
+  {
+    "name": "Jersey",
+    "code": "JE",
+    "flag": "🇯🇪",
+    "dialCode": "+44"
+  },
+  {
+    "name": "Jamaica",
+    "code": "JM",
+    "flag": "🇯🇲",
+    "dialCode": "+1876"
+  },
+  {
+    "name": "Jordan",
+    "code": "JO",
+    "flag": "🇯🇴",
+    "dialCode": "+962"
+  },
+  {
+    "name": "Japan",
+    "code": "JP",
+    "flag": "🇯🇵",
+    "dialCode": "+81"
+  },
+  {
+    "name": "Kenya",
+    "code": "KE",
+    "flag": "🇰🇪",
+    "dialCode": "+254"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "code": "KG",
+    "flag": "🇰🇬",
+    "dialCode": "+996"
+  },
+  {
+    "name": "Cambodia",
+    "code": "KH",
+    "flag": "🇰🇭",
+    "dialCode": "+855"
+  },
+  {
+    "name": "Kiribati",
+    "code": "KI",
+    "flag": "🇰🇮",
+    "dialCode": "+686"
+  },
+  {
+    "name": "Comoros",
+    "code": "KM",
+    "flag": "🇰🇲",
+    "dialCode": "+269"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "code": "KN",
+    "flag": "🇰🇳",
+    "dialCode": "+1869"
+  },
+  {
+    "name": "Korea, Democratic People's Republic of",
+    "code": "KP",
+    "flag": "🇰🇵",
+    "dialCode": ""
+  },
+  {
+    "name": "Korea, Republic of",
+    "code": "KR",
+    "flag": "🇰🇷",
+    "dialCode": ""
+  },
+  {
+    "name": "Kuwait",
+    "code": "KW",
+    "flag": "🇰🇼",
+    "dialCode": "+965"
+  },
+  {
+    "name": "Cayman Islands",
+    "code": "KY",
+    "flag": "🇰🇾",
+    "dialCode": "+1345"
+  },
+  {
+    "name": "Kazakhstan",
+    "code": "KZ",
+    "flag": "🇰🇿",
+    "dialCode": "+76"
+  },
+  {
+    "name": "Lao People's Democratic Republic",
+    "code": "LA",
+    "flag": "🇱🇦",
+    "dialCode": "+856"
+  },
+  {
+    "name": "Lebanon",
+    "code": "LB",
+    "flag": "🇱🇧",
+    "dialCode": "+961"
+  },
+  {
+    "name": "Saint Lucia",
+    "code": "LC",
+    "flag": "🇱🇨",
+    "dialCode": "+1758"
+  },
+  {
+    "name": "Liechtenstein",
+    "code": "LI",
+    "flag": "🇱🇮",
+    "dialCode": "+423"
+  },
+  {
+    "name": "Sri Lanka",
+    "code": "LK",
+    "flag": "🇱🇰",
+    "dialCode": "+94"
+  },
+  {
+    "name": "Liberia",
+    "code": "LR",
+    "flag": "🇱🇷",
+    "dialCode": "+231"
+  },
+  {
+    "name": "Lesotho",
+    "code": "LS",
+    "flag": "🇱🇸",
+    "dialCode": "+266"
+  },
+  {
+    "name": "Lithuania",
+    "code": "LT",
+    "flag": "🇱🇹",
+    "dialCode": "+370"
+  },
+  {
+    "name": "Luxembourg",
+    "code": "LU",
+    "flag": "🇱🇺",
+    "dialCode": "+352"
+  },
+  {
+    "name": "Latvia",
+    "code": "LV",
+    "flag": "🇱🇻",
+    "dialCode": "+371"
+  },
+  {
+    "name": "Libya",
+    "code": "LY",
+    "flag": "🇱🇾",
+    "dialCode": "+218"
+  },
+  {
+    "name": "Morocco",
+    "code": "MA",
+    "flag": "🇲🇦",
+    "dialCode": "+212"
+  },
+  {
+    "name": "Monaco",
+    "code": "MC",
+    "flag": "🇲🇨",
+    "dialCode": "+377"
+  },
+  {
+    "name": "Moldova, Republic of",
+    "code": "MD",
+    "flag": "🇲🇩",
+    "dialCode": ""
+  },
+  {
+    "name": "Montenegro",
+    "code": "ME",
+    "flag": "🇲🇪",
+    "dialCode": ""
+  },
+  {
+    "name": "Saint Martin (French part)",
+    "code": "MF",
+    "flag": "🇲🇫",
+    "dialCode": ""
+  },
+  {
+    "name": "Madagascar",
+    "code": "MG",
+    "flag": "🇲🇬",
+    "dialCode": "+261"
+  },
+  {
+    "name": "Marshall Islands",
+    "code": "MH",
+    "flag": "🇲🇭",
+    "dialCode": "+692"
+  },
+  {
+    "name": "North Macedonia",
+    "code": "MK",
+    "flag": "🇲🇰",
+    "dialCode": ""
+  },
+  {
+    "name": "Mali",
+    "code": "ML",
+    "flag": "🇲🇱",
+    "dialCode": "+223"
+  },
+  {
+    "name": "Myanmar",
+    "code": "MM",
+    "flag": "🇲🇲",
+    "dialCode": ""
+  },
+  {
+    "name": "Mongolia",
+    "code": "MN",
+    "flag": "🇲🇳",
+    "dialCode": "+976"
+  },
+  {
+    "name": "Macao",
+    "code": "MO",
+    "flag": "🇲🇴",
+    "dialCode": ""
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "code": "MP",
+    "flag": "🇲🇵",
+    "dialCode": "+1670"
+  },
+  {
+    "name": "Martinique",
+    "code": "MQ",
+    "flag": "🇲🇶",
+    "dialCode": "+596"
+  },
+  {
+    "name": "Mauritania",
+    "code": "MR",
+    "flag": "🇲🇷",
+    "dialCode": "+222"
+  },
+  {
+    "name": "Montserrat",
+    "code": "MS",
+    "flag": "🇲🇸",
+    "dialCode": "+1664"
+  },
+  {
+    "name": "Malta",
+    "code": "MT",
+    "flag": "🇲🇹",
+    "dialCode": "+356"
+  },
+  {
+    "name": "Mauritius",
+    "code": "MU",
+    "flag": "🇲🇺",
+    "dialCode": "+230"
+  },
+  {
+    "name": "Maldives",
+    "code": "MV",
+    "flag": "🇲🇻",
+    "dialCode": "+960"
+  },
+  {
+    "name": "Malawi",
+    "code": "MW",
+    "flag": "🇲🇼",
+    "dialCode": "+265"
+  },
+  {
+    "name": "Mexico",
+    "code": "MX",
+    "flag": "🇲🇽",
+    "dialCode": "+52"
+  },
+  {
+    "name": "Malaysia",
+    "code": "MY",
+    "flag": "🇲🇾",
+    "dialCode": "+60"
+  },
+  {
+    "name": "Mozambique",
+    "code": "MZ",
+    "flag": "🇲🇿",
+    "dialCode": "+258"
+  },
+  {
+    "name": "Namibia",
+    "code": "NA",
+    "flag": "🇳🇦",
+    "dialCode": "+264"
+  },
+  {
+    "name": "New Caledonia",
+    "code": "NC",
+    "flag": "🇳🇨",
+    "dialCode": "+687"
+  },
+  {
+    "name": "Niger",
+    "code": "NE",
+    "flag": "🇳🇪",
+    "dialCode": "+227"
+  },
+  {
+    "name": "Norfolk Island",
+    "code": "NF",
+    "flag": "🇳🇫",
+    "dialCode": "+672"
+  },
+  {
+    "name": "Nigeria",
+    "code": "NG",
+    "flag": "🇳🇬",
+    "dialCode": "+234"
+  },
+  {
+    "name": "Nicaragua",
+    "code": "NI",
+    "flag": "🇳🇮",
+    "dialCode": "+505"
+  },
+  {
+    "name": "Netherlands",
+    "code": "NL",
+    "flag": "🇳🇱",
+    "dialCode": "+31"
+  },
+  {
+    "name": "Norway",
+    "code": "NO",
+    "flag": "🇳🇴",
+    "dialCode": "+47"
+  },
+  {
+    "name": "Nepal",
+    "code": "NP",
+    "flag": "🇳🇵",
+    "dialCode": "+977"
+  },
+  {
+    "name": "Nauru",
+    "code": "NR",
+    "flag": "🇳🇷",
+    "dialCode": "+674"
+  },
+  {
+    "name": "Niue",
+    "code": "NU",
+    "flag": "🇳🇺",
+    "dialCode": "+683"
+  },
+  {
+    "name": "New Zealand",
+    "code": "NZ",
+    "flag": "🇳🇿",
+    "dialCode": "+64"
+  },
+  {
+    "name": "Oman",
+    "code": "OM",
+    "flag": "🇴🇲",
+    "dialCode": "+968"
+  },
+  {
+    "name": "Panama",
+    "code": "PA",
+    "flag": "🇵🇦",
+    "dialCode": "+507"
+  },
+  {
+    "name": "Peru",
+    "code": "PE",
+    "flag": "🇵🇪",
+    "dialCode": "+51"
+  },
+  {
+    "name": "French Polynesia",
+    "code": "PF",
+    "flag": "🇵🇫",
+    "dialCode": "+689"
+  },
+  {
+    "name": "Papua New Guinea",
+    "code": "PG",
+    "flag": "🇵🇬",
+    "dialCode": "+675"
+  },
+  {
+    "name": "Philippines",
+    "code": "PH",
+    "flag": "🇵🇭",
+    "dialCode": "+63"
+  },
+  {
+    "name": "Pakistan",
+    "code": "PK",
+    "flag": "🇵🇰",
+    "dialCode": "+92"
+  },
+  {
+    "name": "Poland",
+    "code": "PL",
+    "flag": "🇵🇱",
+    "dialCode": "+48"
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "code": "PM",
+    "flag": "🇵🇲",
+    "dialCode": "+508"
+  },
+  {
+    "name": "Pitcairn",
+    "code": "PN",
+    "flag": "🇵🇳",
+    "dialCode": ""
+  },
+  {
+    "name": "Puerto Rico",
+    "code": "PR",
+    "flag": "🇵🇷",
+    "dialCode": "+1787"
+  },
+  {
+    "name": "Palestine, State of",
+    "code": "PS",
+    "flag": "🇵🇸",
+    "dialCode": ""
+  },
+  {
+    "name": "Portugal",
+    "code": "PT",
+    "flag": "🇵🇹",
+    "dialCode": "+351"
+  },
+  {
+    "name": "Palau",
+    "code": "PW",
+    "flag": "🇵🇼",
+    "dialCode": "+680"
+  },
+  {
+    "name": "Paraguay",
+    "code": "PY",
+    "flag": "🇵🇾",
+    "dialCode": "+595"
+  },
+  {
+    "name": "Qatar",
+    "code": "QA",
+    "flag": "🇶🇦",
+    "dialCode": "+974"
+  },
+  {
+    "name": "Réunion",
+    "code": "RE",
+    "flag": "🇷🇪",
+    "dialCode": "+262"
+  },
+  {
+    "name": "Romania",
+    "code": "RO",
+    "flag": "🇷🇴",
+    "dialCode": "+40"
+  },
+  {
+    "name": "Serbia",
+    "code": "RS",
+    "flag": "🇷🇸",
+    "dialCode": "+381"
+  }
+]
