@@ -1,0 +1,34 @@
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		293FE143B807651E347F948A = {isa = PBXBuildFile; fileRef = 9527093A63CB5CCCDBE9BE44; };
+		9527093A63CB5CCCDBE9BE44 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		447889EAA1C7F73C74C48F01 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE9B06E41B1068292C075759 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD14E83AA5593487B21C6D1C = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		F7A2A3A53521422F721BD572 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		A0CF2B14397D4E47BB8C1D22 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Profile.xcconfig; sourceTree = "<group>"; };
+		6EF52DC756907CAC3DFBDF0F = {isa = PBXGroup; children = (9527093A63CB5CCCDBE9BE44, 447889EAA1C7F73C74C48F01,); path = Runner; sourceTree = "<group>"; };
+		EF7914EABFAA239F4664881B = {isa = PBXGroup; children = (CD14E83AA5593487B21C6D1C, F7A2A3A53521422F721BD572, A0CF2B14397D4E47BB8C1D22,); path = Flutter; sourceTree = "<group>"; };
+		B8EC8FC7688E926AAF07BC43 = {isa = PBXGroup; children = (FE9B06E41B1068292C075759,); name = Products; sourceTree = "<group>"; };
+		E665F0782AB49617D8E15314 = {isa = PBXGroup; children = (6EF52DC756907CAC3DFBDF0F, EF7914EABFAA239F4664881B, B8EC8FC7688E926AAF07BC43,); sourceTree = "<group>"; };
+		259A5DC0871B17476CFDCE41 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (293FE143B807651E347F948A,); runOnlyForDeploymentPostprocessing = 0; };
+		84B777F14FEB0237C07E2EDC = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		091039EE206A982974546BEE = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		059242C650852B3353D0FA81 = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); inputFileListPaths = (); inputPaths = (); name = "Flutter Build"; outputFileListPaths = (); outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "\"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build"; };
+		3E746795778E40304A9A45EB = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); inputFileListPaths = (); inputPaths = (); name = "Embed Flutter Frameworks"; outputFileListPaths = (); outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "\"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" embed_and_thin"; };
+		80D2124E4B2CBB69BDA2340F = {isa = PBXNativeTarget; buildConfigurationList = 5E4A96467C431C42689D8521; buildPhases = (059242C650852B3353D0FA81, 259A5DC0871B17476CFDCE41, 84B777F14FEB0237C07E2EDC, 091039EE206A982974546BEE, 3E746795778E40304A9A45EB,); buildRules = (); dependencies = (); name = Runner; productName = Runner; productReference = FE9B06E41B1068292C075759; productType = "com.apple.product-type.application"; };
+		BE43E984DE4A2FEA46D00A1D = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1600; TargetAttributes = {80D2124E4B2CBB69BDA2340F = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = CDF5EEFC239274A371EC1EC2; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = E665F0782AB49617D8E15314; productRefGroup = B8EC8FC7688E926AAF07BC43; projectDirPath = ""; projectRoot = ""; targets = (80D2124E4B2CBB69BDA2340F,); };
+		CDF5EEFC239274A371EC1EC2 = {isa = XCConfigurationList; buildConfigurations = (62608FF23B4FFBAA23B59321, 70DA87CC138EE89300DB7051, B73C4718C23E48B6B1AA9A6D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		5E4A96467C431C42689D8521 = {isa = XCConfigurationList; buildConfigurations = (4A3CA7F96C26AFF88C0C86A6, 60666D7CD23F142BB109278D, 4D6E87AB5FAD49C18DC4A0BB,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		62608FF23B4FFBAA23B59321 = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 13.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		70DA87CC138EE89300DB7051 = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 13.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+		B73C4718C23E48B6B1AA9A6D = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 13.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Profile; };
+		4A3CA7F96C26AFF88C0C86A6 = {isa = XCBuildConfiguration; baseConfigurationReference = CD14E83AA5593487B21C6D1C; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Runner/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.study.keys; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; VERSIONING_SYSTEM = "apple-generic"; MARKETING_VERSION = 1.0.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		60666D7CD23F142BB109278D = {isa = XCBuildConfiguration; baseConfigurationReference = F7A2A3A53521422F721BD572; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Runner/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.study.keys; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; VERSIONING_SYSTEM = "apple-generic"; MARKETING_VERSION = 1.0.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		4D6E87AB5FAD49C18DC4A0BB = {isa = XCBuildConfiguration; baseConfigurationReference = A0CF2B14397D4E47BB8C1D22; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Runner/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.study.keys; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; VERSIONING_SYSTEM = "apple-generic"; MARKETING_VERSION = 1.0.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Profile; };
+	};
+	rootObject = BE43E984DE4A2FEA46D00A1D;
+}
