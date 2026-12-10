@@ -1,0 +1,5 @@
+GOOGLE_MAPS_API_KEY =
+PRODUCT_BUNDLE_IDENTIFIER = ru.university.myapp
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+#include? "Secrets.xcconfig"

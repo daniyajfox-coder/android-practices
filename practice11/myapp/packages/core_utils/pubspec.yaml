@@ -1,0 +1,15 @@
+name: core_utils
+version: 1.0.0
+description: Набор общих утилит приложения.
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  clock: ^1.1.0
+  crypto: ^3.0.0
+  intl: ^0.20.0
+
+dev_dependencies:
+  test: ^1.28.0

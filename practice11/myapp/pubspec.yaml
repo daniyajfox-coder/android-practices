@@ -1,0 +1,49 @@
+name: myapp_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - app
+  - packages/api_client
+  - packages/ui_kit
+  - packages/core_utils
+  - packages/my_math
+
+# ^2.1.0 разрешает >=2.1.0 <3.0.0, ^0.4.5 разрешает >=0.4.5 <0.5.0, диапазон >=1.0.0 <=1.5.0 включает обе границы.
+# Версия any не ограничивает API и делает обновления невоспроизводимыми.
+# intl и crypto объединяют несовместимые диапазоны пакетов: риск сбоя в рантайме, API нужно проверить перед релизом.
+dependency_overrides:
+  crypto: 3.0.0
+  intl: ^0.20.3
+  clock: ^1.1.0
+  flutter_gen_core: 5.15.1
+  image: 4.3.0
+
+dev_dependencies:
+  melos: ^7.0.0
+
+melos:
+  scripts:
+    get:
+      run: cd app && flutter pub get
+    test_dart:
+      exec:
+        command: dart test
+        concurrency: 1
+        failFast: true
+      packageFilters:
+        scope:
+          - api_client
+          - core_utils
+          - my_math
+    test_flutter:
+      exec:
+        command: flutter test
+        concurrency: 1
+        failFast: true
+      packageFilters:
+        scope:
+          - myapp
+          - ui_kit

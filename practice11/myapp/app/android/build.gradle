@@ -1,0 +1,33 @@
+rootProject.buildDir = "../build"
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    plugins.withId("com.android.application") {
+        project.android.compileSdk = 37
+    }
+    plugins.withId("com.android.library") {
+        project.android.compileSdk = 37
+    }
+    afterEvaluate {
+        if (project.plugins.hasPlugin("com.android.application") || project.plugins.hasPlugin("com.android.library")) {
+            project.android.compileSdk = 37
+        }
+    }
+    configurations.configureEach {
+        resolutionStrategy.eachDependency { details ->
+            if (details.requested.group == "androidx.core" &&
+                ["core", "core-ktx"].contains(details.requested.name)) {
+                details.useVersion "1.18.0"
+                details.because("Единая версия AndroidX устраняет конфликт AAR")
+            }
+        }
+    }
+}
+
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

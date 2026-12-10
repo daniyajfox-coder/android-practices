@@ -1,0 +1,44 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+    46E17421931D17CEEF4BF0A8 = {isa = PBXBuildFile; fileRef = 7B09100F6A34238FDFA5CF57; };
+    BE19B6B871B871AD73134E81 = {isa = PBXBuildFile; fileRef = 3DE556D2604A94431BAC9FAC; };
+    13AAFAFC6E221F1E4CC00F7D = {isa = PBXBuildFile; fileRef = 804D0C3E559105ABAFAD0ABA; };
+    63A73CD3E9F37FFBA2968D73 = {isa = PBXBuildFile; fileRef = CAAF6F682369C7F297C14AA4; };
+    7B09100F6A34238FDFA5CF57 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+    3DE556D2604A94431BAC9FAC = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+    2984C7AA458328DE309159B7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
+    804D0C3E559105ABAFAD0ABA = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
+    2E2B05C099223967CFD1401F = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Flutter.framework; path = Flutter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+    E5978F65C38BDF6E574BA27B = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    1763883A0D92D01BC764514E = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+    BC9E8A0251D3D4818E1590E7 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+    C61087927A7AE287324F1853 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Runner-Bridging-Header.h; sourceTree = "<group>"; };
+    C775438CD2112E58CB09B99B = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = AppFrameworkInfo.plist; sourceTree = "<group>"; };
+    CAAF6F682369C7F297C14AA4 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+    2018F41794B31D41490363F8 = {isa = PBXGroup; children = (1763883A0D92D01BC764514E, BC9E8A0251D3D4818E1590E7, C775438CD2112E58CB09B99B, ); name = Flutter; path = Flutter; sourceTree = "<group>"; };
+    B59C7D00B8EB76A00F47803E = {isa = PBXGroup; children = (7B09100F6A34238FDFA5CF57, 3DE556D2604A94431BAC9FAC, C61087927A7AE287324F1853, CAAF6F682369C7F297C14AA4, 2984C7AA458328DE309159B7, 804D0C3E559105ABAFAD0ABA, ); path = Runner; sourceTree = "<group>"; };
+    57437B769A68D608B1577D88 = {isa = PBXGroup; children = (2018F41794B31D41490363F8, B59C7D00B8EB76A00F47803E, 2C420AB631E0FC7AE91482AE, ); sourceTree = "<group>"; };
+    2C420AB631E0FC7AE91482AE = {isa = PBXGroup; children = (E5978F65C38BDF6E574BA27B, 2E2B05C099223967CFD1401F, ); name = Products; sourceTree = "<group>"; };
+    C93E682E1232C1D8DD7CE994 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (46E17421931D17CEEF4BF0A8, 13AAFAFC6E221F1E4CC00F7D, ); runOnlyForDeploymentPostprocessing = 0; };
+    5174D849071398BA32E19DD5 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+    B1CD38DC588BBC333AD077A2 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (63A73CD3E9F37FFBA2968D73, ); runOnlyForDeploymentPostprocessing = 0; };
+    9B4725EE2C45C39BA7B8266B = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); inputPaths = (); name = "Run Flutter Build"; outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "\"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build"; };
+    FBC4A7A4B5F04D2E99C1D3A1 = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); inputPaths = (); name = "Copy Firebase Configuration"; outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "if [ -f \"$PROJECT_DIR/Runner/GoogleService-Info.plist\" ]; then\n  cp \"$PROJECT_DIR/Runner/GoogleService-Info.plist\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/GoogleService-Info.plist\"\nfi\n"; };
+    A6EA00F7B820392C90FCFE2D = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); inputPaths = (); name = "Embed Flutter Frameworks"; outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "\"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" embed_and_thin"; };
+    44407D5789126CF6C01636ED = {isa = PBXNativeTarget; buildConfigurationList = 72746571EA89C6A1E4042E35; buildPhases = (9B4725EE2C45C39BA7B8266B, C93E682E1232C1D8DD7CE994, 5174D849071398BA32E19DD5, B1CD38DC588BBC333AD077A2, FBC4A7A4B5F04D2E99C1D3A1, A6EA00F7B820392C90FCFE2D, ); buildRules = (); dependencies = (); name = Runner; productName = Runner; productReference = E5978F65C38BDF6E574BA27B; productType = "com.apple.product-type.application"; };
+    92B5863F67C1C0987D5A010C = {isa = PBXProject; attributes = {LastUpgradeCheck = 1600; ORGANIZATIONNAME = University; }; buildConfigurationList = C1B63B5F7882C5DDC90668A3; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = 57437B769A68D608B1577D88; productRefGroup = 2C420AB631E0FC7AE91482AE; projectDirPath = ""; projectRoot = ""; targets = (44407D5789126CF6C01636ED, ); };
+    15573514733073A532E46FAC = {isa = PBXTargetDependency; target = 44407D5789126CF6C01636ED; targetProxy = 9A4B0570CF296D51C31E372E; };
+    9A4B0570CF296D51C31E372E = {isa = PBXContainerItemProxy; containerPortal = 92B5863F67C1C0987D5A010C; proxyType = 1; remoteGlobalIDString = 44407D5789126CF6C01636ED; remoteInfo = Runner; };
+    C1B63B5F7882C5DDC90668A3 = {isa = XCConfigurationList; buildConfigurations = (C0C996ED1B98B4A1335091E5, 3AC544F9FE87106DF91055C1, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    72746571EA89C6A1E4042E35 = {isa = XCConfigurationList; buildConfigurations = (331F1EA732B7C55FED8BDDE5, 3928E2E98FBCD69DBA663EB2, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    C0C996ED1B98B4A1335091E5 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; }; name = Debug; };
+    3AC544F9FE87106DF91055C1 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; }; name = Release; };
+    331F1EA732B7C55FED8BDDE5 = {isa = XCBuildConfiguration; baseConfigurationReference = 1763883A0D92D01BC764514E; buildSettings = {CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Runner/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = ru.university.myapp; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_OBJC_BRIDGING_HEADER = Runner/Runner-Bridging-Header.h; SWIFT_VERSION = 5.0; CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 15.0; }; name = Debug; };
+    3928E2E98FBCD69DBA663EB2 = {isa = XCBuildConfiguration; baseConfigurationReference = BC9E8A0251D3D4818E1590E7; buildSettings = {CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Runner/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = ru.university.myapp; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_OBJC_BRIDGING_HEADER = Runner/Runner-Bridging-Header.h; SWIFT_VERSION = 5.0; CODE_SIGN_ENTITLEMENTS = Runner/RunnerRelease.entitlements; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 15.0; }; name = Release; };
+  };
+  rootObject = 92B5863F67C1C0987D5A010C;
+}

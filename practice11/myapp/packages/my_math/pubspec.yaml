@@ -1,0 +1,10 @@
+name: my_math
+version: 1.0.0
+description: Локальный пакет математических функций.
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  test: ^1.28.0
